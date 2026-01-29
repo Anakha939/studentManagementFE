@@ -1,1 +1,1 @@
-export const baseUrl = " http://localhost:3000"
+export const baseUrl = " https://studentmanagementbe-d2a7.onrender.com"
